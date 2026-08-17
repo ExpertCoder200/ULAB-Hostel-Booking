@@ -1,0 +1,7 @@
+body { background: #f7f7f9; }
+.room-card { transition: transform .15s ease; border-radius: 12px; overflow: hidden; }
+.room-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,.08); }
+.badge-available { background: #198754; }
+.badge-full { background: #6c757d; }
+.badge-maintenance { background: #ffc107; color:#000; }
+.navbar-brand { letter-spacing: .5px; }
